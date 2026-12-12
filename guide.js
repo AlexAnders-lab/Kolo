@@ -11,15 +11,17 @@ const rtl=lang==='he'||lang==='ar';
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const LANGS=['ru','uk','en','he','ar'];
 function setLang(code){if(code===lang)return;try{localStorage.setItem('parents-language',code)}catch{}const u=new URL(location.href);u.searchParams.set('lang',code);location.href=u.href}
-const GLOBE='<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 2.6 15.2 0 18M12 3c-2.6 2.8-2.6 15.2 0 18M5 7.5h14M5 16.5h14"/></svg>';
-function langList(){return LANGS.map(c=>`<button type="button" role="menuitemradio" aria-checked="${c===lang}" data-pick-lang="${c}" lang="${c}" dir="${c==='he'||c==='ar'?'rtl':'ltr'}"><span>${esc(GUIDE[c].name)}</span><small>${c.toUpperCase()}</small></button>`).join('')}
+const LANG_CODE={ru:'RU',uk:'UA',en:'EN',he:'HE',ar:'AR'};
+const GLOBE='<svg class="globe-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 2.6 15.2 0 18M12 3c-2.6 2.8-2.6 15.2 0 18"/></svg>';
+const CARET='<svg class="globe-caret" viewBox="0 0 12 12" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>';
+function langList(){return LANGS.map(c=>`<button type="button" role="menuitemradio" aria-checked="${c===lang}" data-pick-lang="${c}" lang="${c}" dir="${c==='he'||c==='ar'?'rtl':'ltr'}"><span>${esc(GUIDE[c].name)}</span><small>${LANG_CODE[c]}</small></button>`).join('')}
 function bindMenu(wrap){const btn=wrap.querySelector('.globe-key'),list=wrap.querySelector('.lang-list');
   const close=()=>{list.hidden=true;btn.setAttribute('aria-expanded','false')};
   btn.addEventListener('click',e=>{e.stopPropagation();const open=list.hidden;list.hidden=!open;btn.setAttribute('aria-expanded',String(open));if(open)list.querySelector('[aria-checked="true"]')?.focus()});
   list.querySelectorAll('[data-pick-lang]').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.pickLang)));
   document.addEventListener('click',e=>{if(!wrap.contains(e.target))close()});
   wrap.addEventListener('keydown',e=>{if(e.key==='Escape'){close();btn.focus()}});}
-function globeMenu(cls){return `<div class="lang-menu ${cls||''}" data-no-translate><button type="button" class="globe-key" aria-haspopup="true" aria-expanded="false" aria-label="${esc(T.lang)}">${GLOBE}</button><div class="lang-list" role="menu" aria-label="${esc(T.lang)}" hidden>${langList()}</div></div>`}
+function globeMenu(cls){return `<div class="lang-menu ${cls||''}" data-no-translate><button type="button" class="globe-key" aria-haspopup="true" aria-expanded="false" aria-label="${esc(T.lang)}: ${esc(GUIDE[lang].name)}" title="${esc(T.lang)}">${GLOBE}<span class="globe-code" lang="en">${LANG_CODE[lang]}</span>${CARET}</button><div class="lang-list" role="menu" aria-label="${esc(T.lang)}" hidden>${langList()}</div></div>`}
 
 /* Globe in the side menu replaces the row of language buttons. */
 function initGlobe(){const old=document.querySelector('.language-switch');if(!old)return;const holder=document.createElement('div');holder.innerHTML=globeMenu('in-aside');const menu=holder.firstElementChild;old.replaceWith(menu);const cur=document.createElement('span');cur.className='globe-current';cur.textContent=GUIDE[lang].name;menu.insertBefore(cur,menu.querySelector('.lang-list'));bindMenu(menu)}
