@@ -229,6 +229,8 @@ a.dr-sub.ready{color:var(--ink);font-weight:700;text-decoration:none;background:
 .g-stop summary{min-height:48px;display:flex;align-items:center;padding:0 16px;font-weight:800;cursor:pointer}
 .g-stop ul{margin:0;padding:0 16px 14px 34px;line-height:1.55}
 [dir=rtl] .g-stop ul{padding:0 34px 14px 16px}
+.g-list{margin:0;padding-inline-start:22px;display:flex;flex-direction:column;gap:7px;font-size:16px;line-height:1.5}
+.g-src a{color:var(--green);font-weight:700;text-underline-offset:3px;overflow-wrap:anywhere}
 /* ===== Readability pass (2026-12-12): larger small print, centred card titles, calmer topic menu ===== */
 header{font-size:13px;letter-spacing:.3px;line-height:1.35}
 .eyebrow,.small-cap{font-size:12.5px;letter-spacing:1px}
