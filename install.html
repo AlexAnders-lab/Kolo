@@ -49,6 +49,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #ee6a52;outline-offset:3p
     <div class="brand"><img src="icons/icon-192.png" alt=""><span id="name"></span></div>
     <div class="langs" role="group" aria-label="Язык · Language · שפה · اللغة">
       <button type="button" data-lang="ru" lang="ru" aria-label="Русский">RU</button>
+      <button type="button" data-lang="uk" lang="uk" aria-label="Українська">UK</button>
       <button type="button" data-lang="en" lang="en" aria-label="English">EN</button>
       <button type="button" data-lang="he" lang="he" aria-label="עברית">HE</button>
       <button type="button" data-lang="ar" lang="ar" aria-label="العربية">AR</button>
@@ -61,13 +62,14 @@ a:focus-visible,button:focus-visible{outline:3px solid #ee6a52;outline-offset:3p
 (function () {
   'use strict';
   const q = new URLSearchParams(location.search);
-  const DIR = { ru: 'ltr', en: 'ltr', he: 'rtl', ar: 'rtl' };
+  const DIR = { ru: 'ltr', uk: 'ltr', en: 'ltr', he: 'rtl', ar: 'rtl' };
   function guess() {
     const l = (q.get('lang') || '').toLowerCase();
     if (DIR[l]) return l;
     try { const s = localStorage.getItem('parents-language'); if (DIR[s]) return s; } catch (e) {}
     for (const x of (navigator.languages || [navigator.language || '']).map(s => String(s).toLowerCase())) {
-      if (x.startsWith('ru') || x.startsWith('uk')) return 'ru';
+      if (x.startsWith('uk')) return 'uk';
+      if (x.startsWith('ru')) return 'ru';
       if (x.startsWith('he') || x.startsWith('iw')) return 'he';
       if (x.startsWith('ar')) return 'ar';
       if (x.startsWith('en')) return 'en';
@@ -86,9 +88,23 @@ a:focus-visible,button:focus-visible{outline:3px solid #ee6a52;outline-offset:3p
       andH: 'Установка на Android',
       and: ['Откройте эту страницу в <b>Chrome</b>.', 'Нажмите «Открыть сайт».', 'Нажмите меню <kbd>⋮</kbd> → «Установить приложение» (или «Добавить на главный экран»).', 'Подтвердите, и на экране появится иконка.'],
       useH: 'Как пользоваться',
-      use: ['Язык меняется кнопками RU · עברית · EN · العربية, тема (светлая, тёмная, как в системе) там же, в меню.', 'Отметки, заметки и контакты сохраняются только в этом браузере. Чтобы второй родитель видел ваш прогресс, в разделе «Для двоих» скачайте копию и передайте её.', 'После установки основные страницы открываются и без интернета.'],
+      use: ['Язык меняется кнопкой с глобусом 🌐 в меню: русский, українська, English, עברית, العربية. Тема (светлая, тёмная, как в системе) там же.', 'Отметки, заметки и контакты сохраняются только в этом браузере. Чтобы второй родитель видел ваш прогресс, в разделе «Для двоих» скачайте копию и передайте её.', 'После установки основные страницы открываются и без интернета.'],
       sos: 'Экстренная помощь в Израиле: <a href="tel:101"><bdi>101</bdi></a>. Не ищите информацию на сайте, если нужна срочная помощь.',
       upd: 'Обновления приходят сами: откройте сайт с интернетом, закройте и откройте снова.'
+    },
+    uk: {
+      name: 'Незабаром утрьох', title: 'встановлення',
+      h1: 'Підготовка до пологів і перших тижнів із малюком',
+      lead: 'Вісім зрозумілих блоків для двох, пологові поруч, перевірені джерела та тривожні ознаки. Безкоштовно, без реєстрації. Ваші позначки зберігаються лише у вашому телефоні.',
+      open: 'Відкрити сайт', copy: 'Скопіювати посилання', copied: 'Посилання скопійовано', copyFail: 'Скопіюйте посилання з адресного рядка',
+      iosH: 'Встановлення на iPhone',
+      ios: ['Відкрийте цю сторінку в <b>Safari</b>.', 'Натисніть «Відкрити сайт».', 'Унизу натисніть «Поділитися» <kbd>□↑</kbd>.', 'Оберіть «На екран „Додому“» і натисніть «Додати».'],
+      andH: 'Встановлення на Android',
+      and: ['Відкрийте цю сторінку в <b>Chrome</b>.', 'Натисніть «Відкрити сайт».', 'Натисніть меню <kbd>⋮</kbd> → «Встановити застосунок» (або «Додати на головний екран»).', 'Підтвердьте, і на екрані з’явиться іконка.'],
+      useH: 'Як користуватися',
+      use: ['Мова змінюється кнопкою з глобусом 🌐 у меню: русский, українська, English, עברית, العربية. Тема (світла, темна, як у системі) там само.', 'Позначки, нотатки та контакти зберігаються лише в цьому браузері. Щоб другий із батьків бачив ваш прогрес, у розділі «Для двох» завантажте копію та передайте її.', 'Після встановлення основні сторінки відкриваються й без інтернету.'],
+      sos: 'Екстрена допомога в Ізраїлі: <a href="tel:101"><bdi>101</bdi></a>. Не шукайте інформацію на сайті, якщо потрібна термінова допомога.',
+      upd: 'Оновлення приходять самі: відкрийте сайт з інтернетом, закрийте й відкрийте знову.'
     },
     en: {
       name: 'Soon We’ll Be Three', title: 'install',
@@ -100,7 +116,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #ee6a52;outline-offset:3p
       andH: 'Install on Android',
       and: ['Open this page in <b>Chrome</b>.', 'Tap “Open the site”.', 'Tap the menu <kbd>⋮</kbd> → “Install app” (or “Add to Home screen”).', 'Confirm, and the icon appears on your screen.'],
       useH: 'How to use it',
-      use: ['Switch language with RU · עברית · EN · العربية; the theme (light, dark, match device) is in the same menu.', 'Progress, notes and contacts are saved only in this browser. To share progress with your partner, download a copy in the “For both of us” section and send it.', 'Once installed, the main pages open even without internet.'],
+      use: ['Switch language with the globe button 🌐 in the menu: Русский, Українська, English, עברית, العربية. The theme (light, dark, match device) is in the same menu.', 'Progress, notes and contacts are saved only in this browser. To share progress with your partner, download a copy in the “For both of us” section and send it.', 'Once installed, the main pages open even without internet.'],
       sos: 'Emergency help in Israel: <a href="tel:101"><bdi>101</bdi></a>. Do not look for information on the site if you need urgent help.',
       upd: 'Updates arrive by themselves: open the site while online, close it and open it again.'
     },
@@ -114,7 +130,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #ee6a52;outline-offset:3p
       andH: 'התקנה באנדרואיד',
       and: ['פתחו את הדף הזה ב-<b>Chrome</b>.', 'הקישו "פתיחת האתר".', 'הקישו על התפריט <kbd>⋮</kbd> ← "התקנת האפליקציה" (או "הוספה למסך הבית").', 'אשרו, והסמל יופיע במסך.'],
       useH: 'איך משתמשים',
-      use: ['מחליפים שפה בכפתורים RU · עברית · EN · العربية; ערכת הנושא (בהירה, כהה, לפי המכשיר) נמצאת באותו תפריט.', 'הסימונים, ההערות ואנשי הקשר נשמרים רק בדפדפן הזה. כדי לשתף את ההתקדמות עם בן או בת הזוג, הורידו עותק בקטע "לשנינו" ושלחו אותו.', 'אחרי ההתקנה, הדפים העיקריים נפתחים גם בלי אינטרנט.'],
+      use: ['מחליפים שפה בכפתור הגלובוס 🌐 בתפריט: Русский, Українська, English, עברית, العربية. ערכת הנושא (בהירה, כהה, לפי המכשיר) נמצאת באותו תפריט.', 'הסימונים, ההערות ואנשי הקשר נשמרים רק בדפדפן הזה. כדי לשתף את ההתקדמות עם בן או בת הזוג, הורידו עותק בקטע "לשנינו" ושלחו אותו.', 'אחרי ההתקנה, הדפים העיקריים נפתחים גם בלי אינטרנט.'],
       sos: 'עזרה דחופה בישראל: <a href="tel:101"><bdi>101</bdi></a>. אל תחפשו מידע באתר כשצריך עזרה דחופה.',
       upd: 'העדכונים מגיעים לבד: פתחו את האתר עם אינטרנט, סגרו ופתחו שוב.'
     },
@@ -128,7 +144,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #ee6a52;outline-offset:3p
       andH: 'التثبيت على Android',
       and: ['افتحوا هذه الصفحة في <b>Chrome</b>.', 'اضغطوا «فتح الموقع».', 'اضغطوا القائمة <kbd>⋮</kbd> ← «تثبيت التطبيق» (أو «إضافة إلى الشاشة الرئيسية»).', 'أكّدوا، وستظهر الأيقونة على الشاشة.'],
       useH: 'كيفية الاستخدام',
-      use: ['تُغيَّر اللغة بأزرار RU · עברית · EN · العربية، والمظهر (فاتح، داكن، حسب الجهاز) في القائمة نفسها.', 'تُحفَظ العلامات والملاحظات وأرقام الاتصال في هذا المتصفح فقط. لمشاركة التقدم مع الشريك، نزّلوا نسخة من قسم «لكلينا» وأرسلوها.', 'بعد التثبيت تُفتح الصفحات الرئيسية حتى دون إنترنت.'],
+      use: ['تُغيَّر اللغة بزر الكرة الأرضية 🌐 في القائمة: Русский، Українська، English، עברית، العربية. والمظهر (فاتح، داكن، حسب الجهاز) في القائمة نفسها.', 'تُحفَظ العلامات والملاحظات وأرقام الاتصال في هذا المتصفح فقط. لمشاركة التقدم مع الشريك، نزّلوا نسخة من قسم «لكلينا» وأرسلوها.', 'بعد التثبيت تُفتح الصفحات الرئيسية حتى دون إنترنت.'],
       sos: 'المساعدة الطارئة في إسرائيل: <a href="tel:101"><bdi>101</bdi></a>. لا تبحثوا عن معلومات في الموقع عند الحاجة إلى مساعدة عاجلة.',
       upd: 'تصل التحديثات تلقائيًا: افتحوا الموقع مع اتصال بالإنترنت، ثم أغلقوه وافتحوه مجددًا.'
     }
