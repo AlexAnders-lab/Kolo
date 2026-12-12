@@ -1,5 +1,5 @@
 // Скоро втроём · service worker. A new cache name makes phones fetch the new version and drop the old cache.
-const CACHE_NAME = 'skoro-vtroem-20261212-kolo';
+const CACHE_NAME = 'kolo-20261212';
 const V = '20261212-kolo';
 const APP_SHELL = ['./', './index.html', './install.html', './manifest.webmanifest', `./style.css?v=${V}`, `./languages.js?v=${V}`, `./guide.js?v=${V}`, `./app.js?v=${V}`,
   './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
