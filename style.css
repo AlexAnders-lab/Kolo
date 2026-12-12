@@ -266,3 +266,8 @@ label.field{font-size:14px}
 .dr-sub small{font-size:12px;opacity:.85}
 @media (prefers-reduced-motion:reduce){.splash-bg i,.splash-art .bob,.g-rock,.g-roll,.lang-list{animation:none}.topic-drawer,.drawer-scrim,.splash,.globe-key,.globe-key .globe-caret{transition:none}}
 @media print{.splash,.drawer-scrim,.menu-key,.lang-menu,.g-pause{display:none!important}}
+/* Topic drawer rows: keep each row at its full height. .dr-sec has overflow:hidden, so as a flex item it could shrink below its content in the scrolling list and cut titles at the bottom. */
+.dr-list>.dr-sec{flex:0 0 auto}
+.dr-head{height:auto;line-height:1.3}
+.dr-head b{overflow-wrap:anywhere;hyphens:auto}
+.dr-head>span{line-height:1.2;padding-block:2px}
