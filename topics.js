@@ -68,7 +68,8 @@ window.KoloTopics={
   "0-4": "chronicmeds",
   "0-5": "fertile",
   "0-6": "prelife",
-  "0-7": "fertilehelp"
+  "0-7": "fertilehelp",
+  "5-4": "dadmood"
  },
  "ui": {
   "ru": {
@@ -124,7 +125,27 @@ window.KoloTopics={
    "nice": "NICE NG3: диабет и беременность (2015, обновл. 2020)",
    "ada": "ADA Standards of Care 2026, раздел 15: диабет и беременность",
    "aafp": "AAFP 2023: гестационный диабет (обзор, позиции ACOG и ADA)",
-   "kzDm": "Коль-Зхут: расходники для самоконтроля при диабете (2026)"
+   "kzDm": "Коль-Зхут: расходники для самоконтроля при диабете (2026)",
+   "mindPartner": "Mind: депрессия у партнёров после родов",
+   "eranPar": "ЭРАН: поддержка мам и пап после родов",
+   "kzMhc": "Коль-Зхут: клиники психического здоровья",
+   "kzSahar": "Коль-Зхут: САХАР, помощь в чате",
+   "rPaulson": "Мета-анализ: Paulson, Bazemore, JAMA, 2010",
+   "rCameron": "Мета-анализ: Cameron et al., J Affect Disord, 2016",
+   "rBaldwin": "Обзор качественных исследований: Baldwin et al., JBI, 2018",
+   "rDavenport": "Обзор качественных исследований: Davenport et al., JBI Evid Synth, 2022",
+   "rMartin": "Национальный опрос: Martin et al., JAMA Psychiatry, 2013",
+   "rGettler": "Когортное исследование: Gettler et al., PNAS, 2011",
+   "rSaxbe": "Исследование: Saxbe et al., Horm Behav, 2017",
+   "rStorey": "Исследование: Storey et al., Evol Hum Behav, 2000",
+   "rPiech": "Обзор: Piechowski-Jozwiak, Bogousslavsky, 2018 (couvade)",
+   "rMrayan": "Исследование: Mrayan et al., Am J Mens Health, 2019 (couvade)",
+   "rMatthey": "Проверка EPDS у отцов: Matthey et al., J Affect Disord, 2001",
+   "rMassoudi": "Проверка EPDS у отцов: Massoudi et al., J Affect Disord, 2013",
+   "rGoldstein": "Систематический обзор: Goldstein et al., J Affect Disord, 2020",
+   "rJuan": "Мета-анализ: de-Juan-Iglesias et al., Internet Interv, 2024",
+   "rRamch": "Когортное исследование: Ramchandani et al., Lancet, 2005",
+   "rLeBas": "Мета-анализ: Le Bas et al., JAMA Pediatr, 2025"
   },
   "uk": {
    "call": "Одразу зверніться по допомогу",
@@ -179,7 +200,27 @@ window.KoloTopics={
    "nice": "NICE NG3: діабет і вагітність (2015, оновл. 2020)",
    "ada": "ADA Standards of Care 2026, розділ 15: діабет і вагітність",
    "aafp": "AAFP 2023: гестаційний діабет (огляд, позиції ACOG і ADA)",
-   "kzDm": "Коль-Зхут: витратні матеріали для самоконтролю при діабеті (2026)"
+   "kzDm": "Коль-Зхут: витратні матеріали для самоконтролю при діабеті (2026)",
+   "mindPartner": "Mind: депресія в партнерів після пологів",
+   "eranPar": "ЕРАН: підтримка мам і тат після пологів",
+   "kzMhc": "Коль-Зхут: клініки психічного здоров’я",
+   "kzSahar": "Коль-Зхут: САХАР, допомога в чаті",
+   "rPaulson": "Метааналіз: Paulson, Bazemore, JAMA, 2010",
+   "rCameron": "Метааналіз: Cameron et al., J Affect Disord, 2016",
+   "rBaldwin": "Огляд якісних досліджень: Baldwin et al., JBI, 2018",
+   "rDavenport": "Огляд якісних досліджень: Davenport et al., JBI Evid Synth, 2022",
+   "rMartin": "Національне опитування: Martin et al., JAMA Psychiatry, 2013",
+   "rGettler": "Когортне дослідження: Gettler et al., PNAS, 2011",
+   "rSaxbe": "Дослідження: Saxbe et al., Horm Behav, 2017",
+   "rStorey": "Дослідження: Storey et al., Evol Hum Behav, 2000",
+   "rPiech": "Огляд: Piechowski-Jozwiak, Bogousslavsky, 2018 (couvade)",
+   "rMrayan": "Дослідження: Mrayan et al., Am J Mens Health, 2019 (couvade)",
+   "rMatthey": "Перевірка EPDS у батьків: Matthey et al., J Affect Disord, 2001",
+   "rMassoudi": "Перевірка EPDS у батьків: Massoudi et al., J Affect Disord, 2013",
+   "rGoldstein": "Систематичний огляд: Goldstein et al., J Affect Disord, 2020",
+   "rJuan": "Метааналіз: de-Juan-Iglesias et al., Internet Interv, 2024",
+   "rRamch": "Когортне дослідження: Ramchandani et al., Lancet, 2005",
+   "rLeBas": "Метааналіз: Le Bas et al., JAMA Pediatr, 2025"
   },
   "en": {
    "call": "Get checked straight away",
@@ -234,7 +275,27 @@ window.KoloTopics={
    "nice": "NICE NG3: diabetes in pregnancy (2015, updated 2020)",
    "ada": "ADA Standards of Care 2026, section 15: diabetes in pregnancy",
    "aafp": "AAFP 2023: gestational diabetes (review, ACOG and ADA positions)",
-   "kzDm": "Kol Zchut: self-monitoring supplies for diabetes (2026)"
+   "kzDm": "Kol Zchut: self-monitoring supplies for diabetes (2026)",
+   "mindPartner": "Mind: partners and postnatal depression",
+   "eranPar": "ERAN: support for mothers and fathers after birth",
+   "kzMhc": "Kol Zchut: mental health clinics",
+   "kzSahar": "Kol Zchut: SAHAR online support",
+   "rPaulson": "Meta-analysis: Paulson, Bazemore, JAMA, 2010",
+   "rCameron": "Meta-analysis: Cameron et al., J Affect Disord, 2016",
+   "rBaldwin": "Qualitative systematic review: Baldwin et al., JBI, 2018",
+   "rDavenport": "Qualitative systematic review: Davenport et al., JBI Evid Synth, 2022",
+   "rMartin": "National survey: Martin et al., JAMA Psychiatry, 2013",
+   "rGettler": "Cohort study: Gettler et al., PNAS, 2011",
+   "rSaxbe": "Study: Saxbe et al., Horm Behav, 2017",
+   "rStorey": "Study: Storey et al., Evol Hum Behav, 2000",
+   "rPiech": "Review: Piechowski-Jozwiak, Bogousslavsky, 2018 (couvade)",
+   "rMrayan": "Study: Mrayan et al., Am J Mens Health, 2019 (couvade)",
+   "rMatthey": "EPDS validation in fathers: Matthey et al., J Affect Disord, 2001",
+   "rMassoudi": "EPDS validation in fathers: Massoudi et al., J Affect Disord, 2013",
+   "rGoldstein": "Systematic review: Goldstein et al., J Affect Disord, 2020",
+   "rJuan": "Meta-analysis: de-Juan-Iglesias et al., Internet Interv, 2024",
+   "rRamch": "Cohort study: Ramchandani et al., Lancet, 2005",
+   "rLeBas": "Meta-analysis: Le Bas et al., JAMA Pediatr, 2025"
   },
   "he": {
    "call": "פנו לבדיקה מיד",
@@ -289,7 +350,27 @@ window.KoloTopics={
    "nice": "NICE NG3: סוכרת בהריון (2015, עודכן 2020)",
    "ada": "ADA Standards of Care 2026, פרק 15: סוכרת בהריון",
    "aafp": "AAFP 2023: סוכרת הריון (סקירה, עמדות ACOG ו־ADA)",
-   "kzDm": "כל זכות: ציוד לניטור עצמי בסוכרת (2026)"
+   "kzDm": "כל זכות: ציוד לניטור עצמי בסוכרת (2026)",
+   "mindPartner": "Mind: דיכאון אצל בני זוג אחרי לידה",
+   "eranPar": "ער״ן: תמיכה באמהות ובאבות אחרי לידה",
+   "kzMhc": "כל זכות: טיפול מרפאתי בבריאות הנפש",
+   "kzSahar": "כל זכות: סה״ר, סיוע והקשבה ברשת",
+   "rPaulson": "מטא-אנליזה: Paulson, Bazemore, JAMA, 2010",
+   "rCameron": "מטא-אנליזה: Cameron et al., J Affect Disord, 2016",
+   "rBaldwin": "סקירה של מחקרים איכותניים: Baldwin et al., JBI, 2018",
+   "rDavenport": "סקירה של מחקרים איכותניים: Davenport et al., JBI Evid Synth, 2022",
+   "rMartin": "סקר לאומי: Martin et al., JAMA Psychiatry, 2013",
+   "rGettler": "מחקר עוקבה: Gettler et al., PNAS, 2011",
+   "rSaxbe": "מחקר: Saxbe et al., Horm Behav, 2017",
+   "rStorey": "מחקר: Storey et al., Evol Hum Behav, 2000",
+   "rPiech": "סקירה: Piechowski-Jozwiak, Bogousslavsky, 2018 (couvade)",
+   "rMrayan": "מחקר: Mrayan et al., Am J Mens Health, 2019 (couvade)",
+   "rMatthey": "תיקוף EPDS אצל אבות: Matthey et al., J Affect Disord, 2001",
+   "rMassoudi": "תיקוף EPDS אצל אבות: Massoudi et al., J Affect Disord, 2013",
+   "rGoldstein": "סקירה שיטתית: Goldstein et al., J Affect Disord, 2020",
+   "rJuan": "מטא-אנליזה: de-Juan-Iglesias et al., Internet Interv, 2024",
+   "rRamch": "מחקר עוקבה: Ramchandani et al., Lancet, 2005",
+   "rLeBas": "מטא-אנליזה: Le Bas et al., JAMA Pediatr, 2025"
   },
   "ar": {
    "call": "توجّهوا للفحص فورًا",
@@ -344,7 +425,27 @@ window.KoloTopics={
    "nice": "NICE NG3: السكري في الحمل (2015، حُدّث في 2020)",
    "ada": "ADA Standards of Care 2026، القسم 15: السكري في الحمل",
    "aafp": "AAFP 2023: سكري الحمل (مراجعة، ومواقف ACOG وADA)",
-   "kzDm": "كول زخوت: مستلزمات المراقبة الذاتية للسكري (2026)"
+   "kzDm": "كول زخوت: مستلزمات المراقبة الذاتية للسكري (2026)",
+   "mindPartner": "Mind: الاكتئاب لدى الشركاء بعد الولادة",
+   "eranPar": "عيران: دعم الأمهات والآباء بعد الولادة",
+   "kzMhc": "كول زخوت: عيادات الصحة النفسية",
+   "kzSahar": "كول زخوت: سهر، دعم عبر الإنترنت",
+   "rPaulson": "تحليل تلوي: Paulson, Bazemore, JAMA, 2010",
+   "rCameron": "تحليل تلوي: Cameron et al., J Affect Disord, 2016",
+   "rBaldwin": "مراجعة لدراسات نوعية: Baldwin et al., JBI, 2018",
+   "rDavenport": "مراجعة لدراسات نوعية: Davenport et al., JBI Evid Synth, 2022",
+   "rMartin": "مسح وطني: Martin et al., JAMA Psychiatry, 2013",
+   "rGettler": "دراسة أترابية: Gettler et al., PNAS, 2011",
+   "rSaxbe": "دراسة: Saxbe et al., Horm Behav, 2017",
+   "rStorey": "دراسة: Storey et al., Evol Hum Behav, 2000",
+   "rPiech": "مراجعة: Piechowski-Jozwiak, Bogousslavsky, 2018 (couvade)",
+   "rMrayan": "دراسة: Mrayan et al., Am J Mens Health, 2019 (couvade)",
+   "rMatthey": "التحقق من EPDS لدى الآباء: Matthey et al., J Affect Disord, 2001",
+   "rMassoudi": "التحقق من EPDS لدى الآباء: Massoudi et al., J Affect Disord, 2013",
+   "rGoldstein": "مراجعة منهجية: Goldstein et al., J Affect Disord, 2020",
+   "rJuan": "تحليل تلوي: de-Juan-Iglesias et al., Internet Interv, 2024",
+   "rRamch": "دراسة أترابية: Ramchandani et al., Lancet, 2005",
+   "rLeBas": "تحليل تلوي: Le Bas et al., JAMA Pediatr, 2025"
   },
   "am": {
    "call": "ወዲያውኑ ይመርመሩ",
@@ -399,7 +500,27 @@ window.KoloTopics={
    "nice": "NICE NG3፦ በእርግዝና ወቅት የስኳር በሽታ (2015፣ በ2020 የተሻሻለ)",
    "ada": "ADA Standards of Care 2026፣ ክፍል 15፦ በእርግዝና ወቅት የስኳር በሽታ",
    "aafp": "AAFP 2023፦ የእርግዝና ጊዜ የስኳር በሽታ (ግምገማ፣ የACOG እና የADA አቋሞች)",
-   "kzDm": "ኮል ዝኩት፦ ለስኳር በሽታ የራስ ክትትል መሣሪያዎች (2026)"
+   "kzDm": "ኮል ዝኩት፦ ለስኳር በሽታ የራስ ክትትል መሣሪያዎች (2026)",
+   "mindPartner": "Mind፦ ከወሊድ በኋላ በአጋሮች ላይ ድባቴ",
+   "eranPar": "ኤራን (ERAN)፦ ከወሊድ በኋላ ለእናቶችና ለአባቶች ድጋፍ",
+   "kzMhc": "ኮል ዝኩት፦ የአእምሮ ጤና ክሊኒኮች",
+   "kzSahar": "ኮል ዝኩት፦ ሳሃር (SAHAR)፣ የኦንላይን ድጋፍ",
+   "rPaulson": "ሜታ-ትንተና: Paulson, Bazemore, JAMA, 2010",
+   "rCameron": "ሜታ-ትንተና: Cameron et al., J Affect Disord, 2016",
+   "rBaldwin": "የጥራት ጥናቶች ግምገማ: Baldwin et al., JBI, 2018",
+   "rDavenport": "የጥራት ጥናቶች ግምገማ: Davenport et al., JBI Evid Synth, 2022",
+   "rMartin": "ብሔራዊ ዳሰሳ: Martin et al., JAMA Psychiatry, 2013",
+   "rGettler": "የክትትል ጥናት: Gettler et al., PNAS, 2011",
+   "rSaxbe": "ጥናት: Saxbe et al., Horm Behav, 2017",
+   "rStorey": "ጥናት: Storey et al., Evol Hum Behav, 2000",
+   "rPiech": "ግምገማ: Piechowski-Jozwiak, Bogousslavsky, 2018 (couvade)",
+   "rMrayan": "ጥናት: Mrayan et al., Am J Mens Health, 2019 (couvade)",
+   "rMatthey": "የEPDS ማረጋገጫ በአባቶች: Matthey et al., J Affect Disord, 2001",
+   "rMassoudi": "የEPDS ማረጋገጫ በአባቶች: Massoudi et al., J Affect Disord, 2013",
+   "rGoldstein": "ስልታዊ ግምገማ: Goldstein et al., J Affect Disord, 2020",
+   "rJuan": "ሜታ-ትንተና: de-Juan-Iglesias et al., Internet Interv, 2024",
+   "rRamch": "የክትትል ጥናት: Ramchandani et al., Lancet, 2005",
+   "rLeBas": "ሜታ-ትንተና: Le Bas et al., JAMA Pediatr, 2025"
   }
  },
  "tags": {
@@ -632,6 +753,11 @@ window.KoloTopics={
    "type 1 diabetes",
    "type 2 diabetes",
    "HbA1c"
+  ],
+  "dadmood": [
+   "paternal postnatal depression",
+   "couvade syndrome",
+   "EPDS"
   ]
  },
  "src": {
@@ -1205,6 +1331,96 @@ window.KoloTopics={
    [
     "nhsHelp",
     "https://www.nhs.uk/pregnancy/common-symptoms/pregnancy-symptoms-you-need-to-get-help-for/"
+   ]
+  ],
+  "dadmood": [
+   [
+    "nhs",
+    "https://www.nhs.uk/mental-health/conditions/post-natal-depression/overview/"
+   ],
+   [
+    "mindPartner",
+    "https://www.mind.org.uk/information-support/types-of-mental-health-problems/postnatal-depression-and-perinatal-mental-health/partners/"
+   ],
+   [
+    "eranPar",
+    "https://www.eran.org.il/eran-for-the-community/parents/"
+   ],
+   [
+    "eran",
+    "https://www.kolzchut.org.il/he/%D7%A2%D7%A8%22%D7%9F_-_%D7%A2%D7%96%D7%A8%D7%94_%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%94_%D7%A0%D7%A4%D7%A9%D7%99%D7%AA_%D7%91%D7%98%D7%9C%D7%A4%D7%95%D7%9F_%D7%95%D7%91%D7%90%D7%99%D7%A0%D7%98%D7%A8%D7%A0%D7%98"
+   ],
+   [
+    "kzMhc",
+    "https://www.kolzchut.org.il/he/%D7%98%D7%99%D7%A4%D7%95%D7%9C_%D7%9E%D7%A8%D7%A4%D7%90%D7%AA%D7%99_%D7%91%D7%91%D7%A8%D7%99%D7%90%D7%95%D7%AA_%D7%94%D7%A0%D7%A4%D7%A9"
+   ],
+   [
+    "kzSahar",
+    "https://www.kolzchut.org.il/he/%D7%A1%D7%94%D7%A8_-_%D7%A1%D7%99%D7%95%D7%A2_%D7%95%D7%94%D7%A7%D7%A9%D7%91%D7%94_%D7%91%D7%A8%D7%A9%D7%AA"
+   ],
+   [
+    "rPaulson",
+    "https://doi.org/10.1001/jama.2010.605"
+   ],
+   [
+    "rCameron",
+    "https://doi.org/10.1016/j.jad.2016.07.044"
+   ],
+   [
+    "rBaldwin",
+    "https://doi.org/10.11124/JBISRIR-2017-003773"
+   ],
+   [
+    "rDavenport",
+    "https://doi.org/10.11124/JBIES-21-00365"
+   ],
+   [
+    "rMartin",
+    "https://doi.org/10.1001/jamapsychiatry.2013.1985"
+   ],
+   [
+    "rGettler",
+    "https://doi.org/10.1073/pnas.1105403108"
+   ],
+   [
+    "rSaxbe",
+    "https://doi.org/10.1016/j.yhbeh.2017.07.014"
+   ],
+   [
+    "rStorey",
+    "https://doi.org/10.1016/s1090-5138(99)00042-2"
+   ],
+   [
+    "rPiech",
+    "https://doi.org/10.1159/000475686"
+   ],
+   [
+    "rMrayan",
+    "https://doi.org/10.1177/1557988318810243"
+   ],
+   [
+    "rMatthey",
+    "https://doi.org/10.1016/s0165-0327(00)00236-6"
+   ],
+   [
+    "rMassoudi",
+    "https://doi.org/10.1016/j.jad.2013.01.005"
+   ],
+   [
+    "rGoldstein",
+    "https://doi.org/10.1016/j.jad.2019.12.029"
+   ],
+   [
+    "rJuan",
+    "https://doi.org/10.1016/j.invent.2024.100759"
+   ],
+   [
+    "rRamch",
+    "https://doi.org/10.1016/S0140-6736(05)66778-5"
+   ],
+   [
+    "rLeBas",
+    "https://doi.org/10.1001/jamapediatrics.2025.0880"
    ]
   ]
  },
@@ -3257,6 +3473,106 @@ window.KoloTopics={
       ]
      ]
     ]
+   },
+   "dadmood": {
+    "t": "Папа после родов: депрессия и переход к отцовству",
+    "lead": "Отцы тоже переживают депрессию и тревогу: во время беременности партнёрши и в первый год после родов. У мужчин она часто выглядит не как грусть, а как раздражительность, уход в работу или алкоголь. Это не слабость, и это лечится.",
+    "parts": [
+     [
+      "Насколько это часто",
+      [
+       "Депрессия бывает примерно у 8–10 из 100 отцов: от беременности партнёрши до года после родов. Сильные данные: мета-анализы 2010 года (43 исследования) и 2016 года (74 исследования).",
+       "В первом мета-анализе больше всего случаев было через 3–6 месяцев после родов, в более новом связи со сроком не нашли. Поэтому следить за собой стоит весь первый год.",
+       "Если депрессия у мамы, у папы она бывает чаще: состояние партнёров связано. Сильные данные: мета-анализы.",
+       "Термин: послеродовая депрессия у отцов (paternal postnatal depression, דיכאון אחרי לידה אצל אבות). Отдельного диагноза для отцов нет: врач оценивает депрессию или тревогу, которая началась в этот период."
+      ]
+     ],
+     [
+      "Как это может выглядеть у мужчин",
+      [
+       "Раздражительность, вспышки злости, постоянное напряжение.",
+       "Уход в работу, телефон, игры или спорт, отдаление от семьи.",
+       "Больше алкоголя или курения, рискованные поступки.",
+       "Жалобы на тело: головная боль, боли в животе, усталость.",
+       "И привычные признаки: подавленность, ничего не радует, плохой сон даже когда есть время спать, чувство вины, мысли «я плохой отец», трудно почувствовать связь с малышом.",
+       "Многие мужчины прячут эти чувства и считают, что сейчас важнее мама и ребёнок. Данные умеренные: обзоры качественных исследований (2018, 2022) и национальный опрос в США о симптомах депрессии у мужчин (2013)."
+      ]
+     ],
+     [
+      "Что повышает риск",
+      [
+       "Депрессия или тревога у партнёрши.",
+       "Недосып, финансовое давление, выход на работу раньше, чем вы готовы.",
+       "Напряжение в паре, мало поддержки, ощущение, что вас «не замечают».",
+       "Иногда явной причины нет. Обратиться за помощью можно и тогда."
+      ]
+     ],
+     [
+      "Переход к отцовству: через что проходят многие",
+      [
+       "Новая роль: «кто я теперь» — партнёр, отец, работник, и как это совместить.",
+       "Много требований сразу: работа, дом, малыш, пара — и почти нет времени на себя.",
+       "Страхи: справлюсь ли, хватит ли денег, всё ли будет хорошо с партнёршей и малышом. До родов ребёнок может казаться «ненастоящим».",
+       "Пара меняется: меньше сна, времени вдвоём и близости. Обычно это временная перестройка.",
+       "Стресс часто снимают «побегом»: дольше на работе, курение. Это помогает ненадолго, но отдаляет от семьи.",
+       "Есть и хорошее: гордость, смысл, близость с ребёнком. Многие отцы хотят больше подготовки и поддержки, чем получают. Данные умеренные: обзор 22 качественных исследований (2018)."
+      ]
+     ],
+     [
+      "Тело и гормоны у отцов",
+      [
+       "У мужчин, которые стали отцами, тестостерон в среднем снижается, сильнее у тех, кто много ухаживает за ребёнком. Это одно большое исследование на Филиппинах (2011).",
+       "В небольшом исследовании (149 пар, 2017) у отцов с более низким тестостероном было больше депрессивных симптомов. Это связь, а не доказанная причина.",
+       "В другом небольшом исследовании (2000) перед родами у будущих отцов был выше уровень пролактина и кортизола.",
+       "Вывод: гормоны меняются и у отцов, но это не диагноз. Не принимайте гормоны и не «поднимайте» тестостерон сами: в исследовании 2017 года высокий тестостерон отцов был связан с худшим самочувствием мам и напряжением в семье."
+      ]
+     ],
+     [
+      "Синдром кувады (couvade syndrome, תסמונת קובאד)",
+      [
+       "У будущего отца во время беременности партнёрши появляются «беременные» симптомы: тошнота, изжога, боли в животе или зубах, головная боль, набор веса, изменения аппетита и настроения.",
+       "Как часто — неясно: в разных исследованиях от примерно 1 из 5 до больше половины будущих отцов (Иордания, 2019: 59%). Разброс объясняют разными определениями и культурой.",
+       "Это не официальный диагноз: его нет в DSM-5 и МКБ-11. Объяснения — стресс и тревога, сопереживание партнёрше, гормональные изменения — пока гипотезы. Данные слабые: обзоры и отдельные исследования.",
+       "Не списывайте новую боль или стойкие жалобы на куваду: их стоит проверить у семейного врача."
+      ]
+     ],
+     [
+      "Опросник EPDS",
+      [
+       "Эдинбургская шкала послеродовой депрессии (Edinburgh Postnatal Depression Scale, EPDS, שאלון אדינבורו) — 10 вопросов о самочувствии за последние 7 дней.",
+       "Её проверяли на отцах (Австралия, 2001; Швеция, 2013). Она работает, но у мужчин баллы в среднем ниже, поэтому пороги другие. У отцов шкала улавливает скорее общий стресс и тревогу, чем только депрессию.",
+       "Результат опросника — не диагноз. Если ответы вас насторожили, покажите их семейному врачу или психологу."
+      ]
+     ],
+     [
+      "Что помогает",
+      [
+       "Говорить: с партнёршей, другом, другими отцами. Прямо скажите, что вам тяжело.",
+       "Сон по очереди, движение, еда по режиму, меньше алкоголя. Это основа, но не лечение.",
+       "Если признаки держатся больше 2 недель или мешают жить, идите к семейному врачу (רופא משפחה). Депрессию у мужчин лечат так же, как у всех: психотерапией, например КПТ (CBT, טיפול קוגניטיבי-התנהגותי), и при необходимости лекарствами.",
+       "Программ помощи именно для отцов пока мало, их эффект изучен слабо (систематические обзоры 2020 и 2024 годов). Это не значит, что помощь не работает: лечат депрессию, и это лечение работает.",
+       "Это важно и для малыша: депрессия отца в первый год связана с эмоциональными и поведенческими трудностями ребёнка позже (исследование 2005 года, мета-анализ 2025 года). Связь небольшая. Это не приговор, а причина помочь себе раньше."
+      ]
+     ],
+     [
+      "Где искать помощь в Израиле",
+      [
+       "Семейный врач (רופא משפחה): оценит состояние и может направить к психологу или психиатру.",
+       "Клиника психического здоровья больничной кассы (מרפאה לבריאות הנפש): запись через семейного врача или колл-центр кассы. Уточните в кассе, нужно ли направление или טופס 17. Обычно бесплатно, у психиатра может быть доплата.",
+       "ЭРАН (ער״ן), линия для мам и пап в беременность и после родов: *9061, анонимно, на иврите.",
+       "ЭРАН 1201: круглосуточно, бесплатно и анонимно; на арабском — нажмите 7. Линия для репатриантов на русском, амхарском, английском и других языках: *3201, вс–чт 16:00–21:00. WhatsApp: 052-845-1201, ежедневно 8:00–24:00.",
+       "САХАР (סה״ר): анонимная помощь в чате на сайте sahar.org.il.",
+       "Если вы ходите в טיפת חלב вместе с партнёршей, можно рассказать о своём состоянии и медсестре."
+      ]
+     ]
+    ],
+    "note": "Насколько это доказано. Сильные данные (мета-анализы): как часто бывает депрессия у отцов и её связь с депрессией у мамы. Умеренные: как она проявляется у мужчин, что повышает риск, связь с развитием ребёнка, опросник EPDS у отцов. Слабые: роль гормонов, синдром кувады, программы помощи именно для отцов. Тема для обучения и не заменяет консультацию врача или психолога.",
+    "call": [
+     "Мысли о самоубийстве или о том, чтобы навредить себе, партнёрше или малышу: звоните 101 или езжайте в ближайший приёмный покой. Поговорить сразу можно в ЭРАН: 1201.",
+     "Несколько ночей почти без сна, но много энергии, или появились странные мысли и убеждения: нужен срочный осмотр в приёмном покое.",
+     "Подавленность, раздражительность или тревога держатся больше 2 недель или мешают работать и заботиться о семье: к семейному врачу в ближайшие дни.",
+     "Пьёте больше, чтобы справиться: скажите об этом врачу."
+    ]
    }
   },
   "uk": {
@@ -5306,6 +5622,106 @@ window.KoloTopics={
        "Залежно від причини пропонують ліки, операцію, внутрішньоматкову інсемінацію або ЕКЗ."
       ]
      ]
+    ]
+   },
+   "dadmood": {
+    "t": "Тато після пологів: депресія і перехід до батьківства",
+    "lead": "Батьки теж переживають депресію і тривогу: під час вагітності партнерки та в перший рік після пологів. У чоловіків вона часто виглядає не як смуток, а як дратівливість, втеча в роботу чи алкоголь. Це не слабкість, і це лікується.",
+    "parts": [
+     [
+      "Наскільки це часто",
+      [
+       "Депресія буває приблизно в 8–10 зі 100 батьків: від вагітності партнерки до року після пологів. Сильні дані: метааналізи 2010 року (43 дослідження) і 2016 року (74 дослідження).",
+       "У першому метааналізі найбільше випадків було через 3–6 місяців після пологів, у новішому зв’язку з терміном не знайшли. Тому стежити за собою варто весь перший рік.",
+       "Якщо депресія в мами, у тата вона буває частіше: стан партнерів пов’язаний. Сильні дані: метааналізи.",
+       "Термін: післяпологова депресія в батьків (paternal postnatal depression, דיכאון אחרי לידה אצל אבות). Окремого діагнозу для батьків немає: лікар оцінює депресію чи тривогу, що почалася в цей період."
+      ]
+     ],
+     [
+      "Як це може виглядати в чоловіків",
+      [
+       "Дратівливість, спалахи злості, постійне напруження.",
+       "Втеча в роботу, телефон, ігри чи спорт, віддалення від сім’ї.",
+       "Більше алкоголю чи куріння, ризиковані вчинки.",
+       "Скарги на тіло: головний біль, біль у животі, втома.",
+       "І звичні ознаки: пригніченість, ніщо не радує, поганий сон навіть коли є час спати, почуття провини, думки «я поганий батько», важко відчути зв’язок із малюком.",
+       "Багато чоловіків приховують ці почуття і вважають, що зараз важливіші мама й дитина. Дані помірні: огляди якісних досліджень (2018, 2022) і національне опитування в США про симптоми депресії в чоловіків (2013)."
+      ]
+     ],
+     [
+      "Що підвищує ризик",
+      [
+       "Депресія чи тривога в партнерки.",
+       "Недосип, фінансовий тиск, вихід на роботу раніше, ніж ви готові.",
+       "Напруження в парі, мало підтримки, відчуття, що вас «не помічають».",
+       "Іноді явної причини немає. Звернутися по допомогу можна й тоді."
+      ]
+     ],
+     [
+      "Перехід до батьківства: через що проходять багато хто",
+      [
+       "Нова роль: «хто я тепер» — партнер, батько, працівник, і як це поєднати.",
+       "Багато вимог одночасно: робота, дім, малюк, пара — і майже немає часу на себе.",
+       "Страхи: чи впораюся, чи вистачить грошей, чи все буде добре з партнеркою і малюком. До пологів дитина може здаватися «несправжньою».",
+       "Пара змінюється: менше сну, часу вдвох і близькості. Зазвичай це тимчасова перебудова.",
+       "Стрес часто знімають «втечею»: довше на роботі, куріння. Це допомагає ненадовго, але віддаляє від сім’ї.",
+       "Є й добре: гордість, сенс, близькість із дитиною. Багато батьків хочуть більше підготовки й підтримки, ніж отримують. Дані помірні: огляд 22 якісних досліджень (2018)."
+      ]
+     ],
+     [
+      "Тіло й гормони в батьків",
+      [
+       "У чоловіків, які стали батьками, тестостерон у середньому знижується, сильніше в тих, хто багато доглядає дитину. Це одне велике дослідження на Філіппінах (2011).",
+       "У невеликому дослідженні (149 пар, 2017) у батьків із нижчим тестостероном було більше депресивних симптомів. Це зв’язок, а не доведена причина.",
+       "В іншому невеликому дослідженні (2000) перед пологами в майбутніх батьків був вищий рівень пролактину й кортизолу.",
+       "Висновок: гормони змінюються і в батьків, але це не діагноз. Не приймайте гормони й не «піднімайте» тестостерон самі: у дослідженні 2017 року високий тестостерон батьків був пов’язаний з гіршим самопочуттям мам і напруженням у сім’ї."
+      ]
+     ],
+     [
+      "Синдром кувади (couvade syndrome, תסמונת קובאד)",
+      [
+       "У майбутнього батька під час вагітності партнерки з’являються «вагітні» симптоми: нудота, печія, біль у животі чи зубах, головний біль, набір ваги, зміни апетиту й настрою.",
+       "Наскільки часто — неясно: у різних дослідженнях від приблизно 1 з 5 до більше половини майбутніх батьків (Йорданія, 2019: 59%). Розкид пояснюють різними визначеннями і культурою.",
+       "Це не офіційний діагноз: його немає в DSM-5 і МКХ-11. Пояснення — стрес і тривога, співпереживання партнерці, гормональні зміни — поки гіпотези. Дані слабкі: огляди й окремі дослідження.",
+       "Не списуйте новий біль чи стійкі скарги на куваду: їх варто перевірити в сімейного лікаря."
+      ]
+     ],
+     [
+      "Опитувальник EPDS",
+      [
+       "Единбурзька шкала післяпологової депресії (Edinburgh Postnatal Depression Scale, EPDS, שאלון אדינבורו) — 10 запитань про самопочуття за останні 7 днів.",
+       "Її перевіряли на батьках (Австралія, 2001; Швеція, 2013). Вона працює, але в чоловіків бали в середньому нижчі, тому пороги інші. У батьків шкала вловлює радше загальний стрес і тривогу, ніж лише депресію.",
+       "Результат опитувальника — не діагноз. Якщо відповіді вас насторожили, покажіть їх сімейному лікарю чи психологу."
+      ]
+     ],
+     [
+      "Що допомагає",
+      [
+       "Говорити: з партнеркою, другом, іншими батьками. Прямо скажіть, що вам важко.",
+       "Сон по черзі, рух, їжа за режимом, менше алкоголю. Це основа, але не лікування.",
+       "Якщо ознаки тримаються понад 2 тижні або заважають жити, йдіть до сімейного лікаря (רופא משפחה). Депресію в чоловіків лікують так само, як у всіх: психотерапією, наприклад КПТ (CBT, טיפול קוגניטיבי-התנהגותי), і за потреби ліками.",
+       "Програм допомоги саме для батьків поки мало, їхній ефект вивчено слабко (систематичні огляди 2020 і 2024 років). Це не означає, що допомога не працює: лікують депресію, і це лікування працює.",
+       "Це важливо й для малюка: депресія батька в перший рік пов’язана з емоційними та поведінковими труднощами дитини пізніше (дослідження 2005 року, метааналіз 2025 року). Зв’язок невеликий. Це не вирок, а причина допомогти собі раніше."
+      ]
+     ],
+     [
+      "Де шукати допомогу в Ізраїлі",
+      [
+       "Сімейний лікар (רופא משפחה): оцінить стан і може направити до психолога чи психіатра.",
+       "Клініка психічного здоров’я лікарняної каси (מרפאה לבריאות הנפש): запис через сімейного лікаря або колл-центр каси. Уточніть у касі, чи потрібне направлення або טופס 17. Зазвичай безкоштовно, у психіатра може бути доплата.",
+       "ЕРАН (ער״ן), лінія для мам і тат під час вагітності та після пологів: *9061, анонімно, івритом.",
+       "ЕРАН 1201: цілодобово, безкоштовно й анонімно; арабською — натисніть 7. Лінія для репатріантів російською, амхарською, англійською та іншими мовами: *3201, нд–чт 16:00–21:00. WhatsApp: 052-845-1201, щодня 8:00–24:00.",
+       "САХАР (סה״ר): анонімна допомога в чаті на сайті sahar.org.il.",
+       "Якщо ви ходите в טיפת חלב разом із партнеркою, можна розповісти про свій стан і медсестрі."
+      ]
+     ]
+    ],
+    "note": "Наскільки це доведено. Сильні дані (метааналізи): як часто буває депресія в батьків і її зв’язок із депресією в мами. Помірні: як вона проявляється в чоловіків, що підвищує ризик, зв’язок із розвитком дитини, опитувальник EPDS у батьків. Слабкі: роль гормонів, синдром кувади, програми допомоги саме для батьків. Тема для навчання і не замінює консультацію лікаря чи психолога.",
+    "call": [
+     "Думки про самогубство або про те, щоб нашкодити собі, партнерці чи малюкові: дзвоніть 101 або їдьте до найближчого приймального відділення. Поговорити одразу можна в ЕРАН: 1201.",
+     "Кілька ночей майже без сну, але багато енергії, або з’явилися дивні думки й переконання: потрібен терміновий огляд у приймальному відділенні.",
+     "Пригніченість, дратівливість чи тривога тримаються понад 2 тижні або заважають працювати й дбати про сім’ю: до сімейного лікаря найближчими днями.",
+     "П’єте більше, щоб упоратися: скажіть про це лікарю."
     ]
    }
   },
@@ -7357,6 +7773,106 @@ window.KoloTopics={
       ]
      ]
     ]
+   },
+   "dadmood": {
+    "t": "Dad after birth: depression and becoming a father",
+    "lead": "Fathers can also have depression and anxiety, during their partner's pregnancy and in the first year after birth. In men it often looks less like sadness and more like irritability, retreating into work or drinking. It is not weakness, and it can be treated.",
+    "parts": [
+     [
+      "How common it is",
+      [
+       "Depression affects roughly 8–10 in 100 fathers, from their partner's pregnancy to a year after birth. Strong evidence: meta-analyses from 2010 (43 studies) and 2016 (74 studies).",
+       "The first meta-analysis found most cases 3–6 months after birth; the newer one found no link with timing. So it is worth watching yourself through the whole first year.",
+       "When the mother is depressed, the father is more often depressed too: partners' moods are linked. Strong evidence: meta-analyses.",
+       "Term: paternal postnatal depression (דיכאון אחרי לידה אצל אבות). There is no separate diagnosis for fathers: the doctor assesses depression or anxiety that started in this period."
+      ]
+     ],
+     [
+      "How it can look in men",
+      [
+       "Irritability, bursts of anger, constant tension.",
+       "Retreating into work, the phone, games or sport; pulling away from the family.",
+       "More alcohol or smoking, risky behaviour.",
+       "Physical complaints: headaches, stomach pain, tiredness.",
+       "And the familiar signs: low mood, nothing feels good, poor sleep even when there is time to sleep, guilt, thoughts like \"I'm a bad father\", finding it hard to feel close to the baby.",
+       "Many men hide these feelings and believe the mother and baby matter more right now. Moderate evidence: reviews of qualitative studies (2018, 2022) and a US national survey on depression symptoms in men (2013)."
+      ]
+     ],
+     [
+      "What raises the risk",
+      [
+       "Depression or anxiety in your partner.",
+       "Lack of sleep, money pressure, going back to work before you feel ready.",
+       "Strain in the relationship, little support, feeling \"invisible\".",
+       "Sometimes there is no clear cause. You can still ask for help."
+      ]
+     ],
+     [
+      "Becoming a father: what many men go through",
+      [
+       "A new role: \"who am I now\" as partner, father and worker, and how to fit it all together.",
+       "Many demands at once: work, home, baby, relationship, and almost no time for yourself.",
+       "Fears: will I cope, will there be enough money, will my partner and baby be OK. Before the birth the baby can feel \"unreal\".",
+       "The relationship changes: less sleep, less time together and less intimacy. This is usually a temporary adjustment.",
+       "Stress is often handled by \"escaping\": longer hours at work, smoking. It helps briefly but creates distance from the family.",
+       "There is good too: pride, meaning, closeness with the child. Many fathers want more preparation and support than they get. Moderate evidence: a review of 22 qualitative studies (2018)."
+      ]
+     ],
+     [
+      "Body and hormones in fathers",
+      [
+       "In men who become fathers, testosterone drops on average, more so in those who do a lot of childcare. This comes from one large study in the Philippines (2011).",
+       "In a small study (149 couples, 2017), fathers with lower testosterone had more depressive symptoms. This is a link, not a proven cause.",
+       "Another small study (2000) found higher prolactin and cortisol in expectant fathers before the birth.",
+       "Bottom line: hormones change in fathers too, but this is not a diagnosis. Do not take hormones or try to \"boost\" testosterone on your own: in the 2017 study, high testosterone in fathers was linked to worse wellbeing in mothers and more family strain."
+      ]
+     ],
+     [
+      "Couvade syndrome (תסמונת קובאד)",
+      [
+       "During the partner's pregnancy, the expectant father develops \"pregnancy\" symptoms: nausea, heartburn, stomach or tooth pain, headaches, weight gain, changes in appetite and mood.",
+       "How common it is is unclear: studies range from about 1 in 5 to more than half of expectant fathers (Jordan, 2019: 59%). The spread is put down to different definitions and cultures.",
+       "It is not an official diagnosis: it is not in DSM-5 or ICD-11. The explanations (stress and anxiety, empathy with the partner, hormonal changes) are still hypotheses. Weak evidence: reviews and single studies.",
+       "Do not put new pain or lasting complaints down to couvade: get them checked by your family doctor."
+      ]
+     ],
+     [
+      "The EPDS questionnaire",
+      [
+       "The Edinburgh Postnatal Depression Scale (EPDS, שאלון אדינבורו) has 10 questions about how you have felt over the past 7 days.",
+       "It has been tested in fathers (Australia, 2001; Sweden, 2013). It works, but men score lower on average, so the cut-offs differ. In fathers it picks up general stress and anxiety more than depression alone.",
+       "A questionnaire score is not a diagnosis. If your answers worry you, show them to your family doctor or a psychologist."
+      ]
+     ],
+     [
+      "What helps",
+      [
+       "Talk: to your partner, a friend, other fathers. Say plainly that you are struggling.",
+       "Taking turns to sleep, movement, regular meals, less alcohol. This is the foundation, not the treatment.",
+       "If the signs last more than 2 weeks or get in the way of daily life, see your family doctor (רופא משפחה). Depression in men is treated the same way as in anyone: talking therapy such as CBT (טיפול קוגניטיבי-התנהגותי) and, if needed, medication.",
+       "There are still few programmes made just for fathers, and their effect is poorly studied (systematic reviews from 2020 and 2024). This does not mean help does not work: depression is treated, and that treatment works.",
+       "It matters for the baby too: a father's depression in the first year is linked with later emotional and behaviour difficulties in the child (a 2005 study, a 2025 meta-analysis). The link is small. It is not a verdict, but a reason to get help sooner."
+      ]
+     ],
+     [
+      "Where to get help in Israel",
+      [
+       "Family doctor (רופא משפחה): will assess how you are and can refer you to a psychologist or psychiatrist.",
+       "Your health fund's mental health clinic (מרפאה לבריאות הנפש): book through your family doctor or the health fund's call centre. Ask the fund whether you need a referral or a טופס 17. It is usually free; a psychiatrist visit may have a co-payment.",
+       "ERAN (ער״ן) line for mothers and fathers in pregnancy and after birth: *9061, anonymous, in Hebrew.",
+       "ERAN 1201: 24 hours, free and anonymous; for Arabic press 7. Line for new immigrants in Russian, Amharic, English and other languages: *3201, Sun–Thu 16:00–21:00. WhatsApp: 052-845-1201, daily 8:00–24:00.",
+       "SAHAR (סה״ר): anonymous chat support on sahar.org.il.",
+       "If you go to טיפת חלב with your partner, you can also tell the nurse how you are doing."
+      ]
+     ]
+    ],
+    "note": "How strong is the evidence. Strong (meta-analyses): how common depression is in fathers and its link with the mother's depression. Moderate: how it shows in men, what raises the risk, the link with child development, the EPDS in fathers. Weak: the role of hormones, couvade syndrome, support programmes made just for fathers. This topic is for learning and does not replace advice from a doctor or psychologist.",
+    "call": [
+     "Thoughts of suicide or of harming yourself, your partner or the baby: call 101 or go to the nearest emergency department. To talk right away, call ERAN: 1201.",
+     "Several nights with almost no sleep but lots of energy, or strange new thoughts and beliefs: you need an urgent check in the emergency department.",
+     "Low mood, irritability or anxiety lasting more than 2 weeks, or getting in the way of work and caring for the family: see your family doctor in the next few days.",
+     "Drinking more to cope: tell your doctor."
+    ]
    }
   },
   "he": {
@@ -9406,6 +9922,106 @@ window.KoloTopics={
        "לפי הסיבה מציעים תרופות, ניתוח, הזרעה תוך־רחמית או הפריה חוץ־גופית."
       ]
      ]
+    ]
+   },
+   "dadmood": {
+    "t": "אבא אחרי לידה: דיכאון והמעבר לאבהות",
+    "lead": "גם אבות חווים דיכאון וחרדה: בזמן ההריון של בת הזוג ובשנה הראשונה אחרי הלידה. אצל גברים זה נראה לעיתים קרובות פחות כמו עצב ויותר כמו עצבנות, בריחה לעבודה או אלכוהול. זו לא חולשה, ויש לזה טיפול.",
+    "parts": [
+     [
+      "כמה זה שכיח",
+      [
+       "דיכאון מופיע בערך אצל 8–10 מכל 100 אבות, מההריון של בת הזוג ועד שנה אחרי הלידה. ראיות חזקות: מטא-אנליזות משנת 2010 (43 מחקרים) ומשנת 2016 (74 מחקרים).",
+       "במטא-אנליזה הראשונה רוב המקרים היו 3–6 חודשים אחרי הלידה, בחדשה יותר לא נמצא קשר לתזמון. לכן כדאי לשים לב לעצמך לאורך כל השנה הראשונה.",
+       "כשהאם בדיכאון, גם האב בדיכאון לעיתים קרובות יותר: מצבם של בני הזוג קשור. ראיות חזקות: מטא-אנליזות.",
+       "המונח: דיכאון אחרי לידה אצל אבות (paternal postnatal depression). אין אבחנה נפרדת לאבות: הרופא מעריך דיכאון או חרדה שהתחילו בתקופה הזו."
+      ]
+     ],
+     [
+      "איך זה יכול להיראות אצל גברים",
+      [
+       "עצבנות, התפרצויות כעס, מתח מתמיד.",
+       "בריחה לעבודה, לטלפון, למשחקים או לספורט, התרחקות מהמשפחה.",
+       "יותר אלכוהול או עישון, התנהגות מסוכנת.",
+       "תלונות גופניות: כאבי ראש, כאבי בטן, עייפות.",
+       "וגם הסימנים המוכרים: מצב רוח ירוד, שום דבר לא משמח, שינה גרועה גם כשיש זמן לישון, אשמה, מחשבות כמו \"אני אבא גרוע\", קושי להרגיש קשר עם התינוק.",
+       "גברים רבים מסתירים את הרגשות האלה וחושבים שעכשיו האם והתינוק חשובים יותר. ראיות בינוניות: סקירות של מחקרים איכותניים (2018, 2022) וסקר לאומי בארה\"ב על תסמיני דיכאון אצל גברים (2013)."
+      ]
+     ],
+     [
+      "מה מעלה את הסיכון",
+      [
+       "דיכאון או חרדה אצל בת הזוג.",
+       "חוסר שינה, לחץ כלכלי, חזרה לעבודה לפני שאתה מרגיש מוכן.",
+       "מתח בזוגיות, מעט תמיכה, תחושה ש\"לא רואים אותך\".",
+       "לפעמים אין סיבה ברורה. גם אז אפשר לפנות לעזרה."
+      ]
+     ],
+     [
+      "המעבר לאבהות: מה גברים רבים עוברים",
+      [
+       "תפקיד חדש: \"מי אני עכשיו\" כבן זוג, אבא ועובד, ואיך לשלב את הכול.",
+       "הרבה דרישות בבת אחת: עבודה, בית, תינוק, זוגיות, וכמעט אין זמן לעצמך.",
+       "פחדים: האם אסתדר, האם יהיה מספיק כסף, האם בת הזוג והתינוק יהיו בסדר. לפני הלידה התינוק יכול להרגיש \"לא אמיתי\".",
+       "הזוגיות משתנה: פחות שינה, פחות זמן ביחד ופחות קרבה. בדרך כלל זו הסתגלות זמנית.",
+       "לעיתים קרובות מתמודדים עם הלחץ ב\"בריחה\": שעות ארוכות יותר בעבודה, עישון. זה עוזר לזמן קצר, אבל מרחיק מהמשפחה.",
+       "יש גם טוב: גאווה, משמעות, קרבה לילד. אבות רבים רוצים יותר הכנה ותמיכה ממה שהם מקבלים. ראיות בינוניות: סקירה של 22 מחקרים איכותניים (2018)."
+      ]
+     ],
+     [
+      "הגוף וההורמונים אצל אבות",
+      [
+       "אצל גברים שהפכו לאבות רמת הטסטוסטרון יורדת בממוצע, יותר אצל מי שמטפל הרבה בילד. זה ממחקר גדול אחד בפיליפינים (2011).",
+       "במחקר קטן (149 זוגות, 2017) לאבות עם טסטוסטרון נמוך יותר היו יותר תסמיני דיכאון. זה קשר, לא סיבה מוכחת.",
+       "במחקר קטן אחר (2000) נמצאו אצל אבות לעתיד לפני הלידה רמות גבוהות יותר של פרולקטין וקורטיזול.",
+       "השורה התחתונה: ההורמונים משתנים גם אצל אבות, אבל זו לא אבחנה. אל תיקחו הורמונים ואל \"תעלו\" טסטוסטרון בעצמכם: במחקר משנת 2017 טסטוסטרון גבוה אצל האב היה קשור למצב רוח גרוע יותר אצל האם ולמתח במשפחה."
+      ]
+     ],
+     [
+      "תסמונת קובאד (couvade syndrome)",
+      [
+       "בזמן ההריון של בת הזוג מופיעים אצל האב לעתיד תסמינים \"של הריון\": בחילה, צרבת, כאבי בטן או שיניים, כאבי ראש, עלייה במשקל, שינויים בתיאבון ובמצב הרוח.",
+       "לא ברור כמה זה שכיח: במחקרים שונים מכ-1 מכל 5 ועד יותר ממחצית האבות לעתיד (ירדן, 2019: 59%). את הפער מסבירים בהגדרות שונות ובתרבות.",
+       "זו לא אבחנה רשמית: היא לא מופיעה ב-DSM-5 וב-ICD-11. ההסברים (לחץ וחרדה, הזדהות עם בת הזוג, שינויים הורמונליים) הם עדיין השערות. ראיות חלשות: סקירות ומחקרים בודדים.",
+       "אל תייחסו כאב חדש או תלונות מתמשכות לתסמונת קובאד: כדאי לבדוק אותם אצל רופא המשפחה."
+      ]
+     ],
+     [
+      "שאלון EPDS",
+      [
+       "שאלון אדינבורו לדיכאון אחרי לידה (Edinburgh Postnatal Depression Scale, EPDS): 10 שאלות על ההרגשה ב-7 הימים האחרונים.",
+       "הוא נבדק אצל אבות (אוסטרליה, 2001; שוודיה, 2013). הוא עובד, אבל אצל גברים הציונים נמוכים יותר בממוצע, ולכן ספי החיתוך שונים. אצל אבות הוא מזהה יותר מצוקה וחרדה כלליות ולא רק דיכאון.",
+       "ציון בשאלון אינו אבחנה. אם התשובות הדאיגו אתכם, הראו אותן לרופא המשפחה או לפסיכולוג."
+      ]
+     ],
+     [
+      "מה עוזר",
+      [
+       "לדבר: עם בת הזוג, עם חבר, עם אבות אחרים. תגיד בפשטות שקשה לך.",
+       "שינה בתורות, תנועה, ארוחות סדירות, פחות אלכוהול. זה הבסיס, לא הטיפול.",
+       "אם הסימנים נמשכים יותר משבועיים או מפריעים לתפקוד, פנה לרופא המשפחה. דיכאון אצל גברים מטופל כמו אצל כולם: טיפול שיחתי כמו טיפול קוגניטיבי-התנהגותי (CBT) ובמידת הצורך תרופות.",
+       "עדיין יש מעט תוכניות שנבנו במיוחד לאבות, והשפעתן נחקרה מעט (סקירות שיטתיות מ-2020 ומ-2024). זה לא אומר שהעזרה לא עובדת: מטפלים בדיכאון, והטיפול הזה עובד.",
+       "זה חשוב גם לתינוק: דיכאון של האב בשנה הראשונה קשור לקשיים רגשיים והתנהגותיים של הילד בהמשך (מחקר מ-2005, מטא-אנליזה מ-2025). הקשר קטן. זה לא גזירת גורל, אלא סיבה לקבל עזרה מוקדם יותר."
+      ]
+     ],
+     [
+      "איפה מקבלים עזרה בישראל",
+      [
+       "רופא המשפחה: יעריך את המצב ויכול להפנות לפסיכולוג או לפסיכיאטר.",
+       "מרפאה לבריאות הנפש של קופת החולים: פונים דרך רופא המשפחה או מוקד הקופה. בדקו בקופה אם צריך הפניה או טופס 17. בדרך כלל ללא תשלום; אצל פסיכיאטר ייתכן תשלום השתתפות עצמית.",
+       "קו ער״ן לאמהות ולאבות בהריון ואחרי לידה: ‎*9061, אנונימי, בעברית.",
+       "ער״ן 1201: מסביב לשעון, חינם ובאנונימיות; לערבית הקישו 7. קו לעולים ברוסית, אמהרית, אנגלית ושפות נוספות: ‎*3201, בימים א׳–ה׳ 16:00 עד 21:00. וואטסאפ: 052-845-1201, כל יום 8:00 עד 24:00.",
+       "סה״ר: סיוע אנונימי בצ'אט באתר sahar.org.il.",
+       "אם אתם מגיעים לטיפת חלב יחד, אפשר לספר גם לאחות איך אתה מרגיש."
+      ]
+     ]
+    ],
+    "note": "עד כמה זה מוכח. ראיות חזקות (מטא-אנליזות): כמה שכיח דיכאון אצל אבות והקשר שלו לדיכאון אצל האם. בינוניות: איך הוא מתבטא אצל גברים, מה מעלה את הסיכון, הקשר להתפתחות הילד, שאלון EPDS אצל אבות. חלשות: תפקיד ההורמונים, תסמונת קובאד, תוכניות עזרה שנבנו במיוחד לאבות. הנושא נועד ללמידה ואינו מחליף התייעצות עם רופא או פסיכולוג.",
+    "call": [
+     "מחשבות על התאבדות או על פגיעה בעצמך, בבת הזוג או בתינוק: התקשרו ל-101 או גשו לחדר המיון הקרוב. לשיחה מיידית: ער״ן 1201.",
+     "כמה לילות כמעט בלי שינה אבל עם הרבה אנרגיה, או מחשבות ואמונות חדשות ומוזרות: צריך בדיקה דחופה בחדר המיון.",
+     "מצב רוח ירוד, עצבנות או חרדה שנמשכים יותר משבועיים או מפריעים לעבודה ולטיפול במשפחה: לרופא המשפחה בימים הקרובים.",
+     "שותה יותר כדי להתמודד: ספר על כך לרופא."
     ]
    }
   },
@@ -11457,6 +12073,106 @@ window.KoloTopics={
       ]
      ]
     ]
+   },
+   "dadmood": {
+    "t": "الأب بعد الولادة: الاكتئاب والانتقال إلى الأبوة",
+    "lead": "الآباء أيضًا قد يعانون من الاكتئاب والقلق: أثناء حمل الشريكة وفي السنة الأولى بعد الولادة. عند الرجال لا يظهر غالبًا كحزن، بل كعصبية أو هروب إلى العمل أو الكحول. هذا ليس ضعفًا، ويمكن علاجه.",
+    "parts": [
+     [
+      "ما مدى انتشاره",
+      [
+       "يصيب الاكتئاب نحو 8–10 من كل 100 أب، منذ حمل الشريكة وحتى سنة بعد الولادة. أدلة قوية: تحليلات تلوية من عام 2010 (43 دراسة) وعام 2016 (74 دراسة).",
+       "في التحليل التلوي الأول كانت معظم الحالات بعد 3–6 أشهر من الولادة، وفي الأحدث لم تُوجد علاقة بالتوقيت. لذلك من المفيد الانتباه لنفسك طوال السنة الأولى.",
+       "عندما تكون الأم مكتئبة، يكون الأب مكتئبًا أكثر أيضًا: حالة الشريكين مترابطة. أدلة قوية: تحليلات تلوية.",
+       "المصطلح: اكتئاب ما بعد الولادة لدى الآباء (paternal postnatal depression، דיכאון אחרי לידה אצל אבות). لا يوجد تشخيص منفصل للآباء: يقيّم الطبيب الاكتئاب أو القلق الذي بدأ في هذه الفترة."
+      ]
+     ],
+     [
+      "كيف قد يظهر عند الرجال",
+      [
+       "عصبية، نوبات غضب، توتر دائم.",
+       "الهروب إلى العمل أو الهاتف أو الألعاب أو الرياضة، والابتعاد عن العائلة.",
+       "زيادة الكحول أو التدخين، سلوك فيه مخاطرة.",
+       "شكاوى جسدية: صداع، ألم في البطن، تعب.",
+       "والعلامات المعروفة أيضًا: مزاج منخفض، لا شيء يُفرح، نوم سيئ حتى عندما يتوفر وقت للنوم، شعور بالذنب، أفكار مثل «أنا أب سيئ»، صعوبة في الشعور بالقرب من الطفل.",
+       "كثير من الرجال يخفون هذه المشاعر ويعتقدون أن الأم والطفل أهم الآن. أدلة متوسطة: مراجعات لدراسات نوعية (2018، 2022) ومسح وطني في الولايات المتحدة حول أعراض الاكتئاب عند الرجال (2013)."
+      ]
+     ],
+     [
+      "ما الذي يزيد الخطر",
+      [
+       "اكتئاب أو قلق لدى الشريكة.",
+       "قلة النوم، ضغط مالي، العودة إلى العمل قبل أن تشعر بأنك مستعد.",
+       "توتر في العلاقة، دعم قليل، شعور بأنك «غير مرئي».",
+       "أحيانًا لا يوجد سبب واضح. ويمكنك طلب المساعدة حتى في هذه الحالة."
+      ]
+     ],
+     [
+      "الانتقال إلى الأبوة: ما يمر به كثير من الرجال",
+      [
+       "دور جديد: «من أنا الآن» كشريك وأب وموظف، وكيف أوفّق بين كل ذلك.",
+       "متطلبات كثيرة في وقت واحد: العمل، البيت، الطفل، العلاقة، وتقريبًا لا وقت لنفسك.",
+       "مخاوف: هل سأتدبر أمري، هل يكفي المال، هل ستكون الشريكة والطفل بخير. قبل الولادة قد يبدو الطفل «غير حقيقي».",
+       "العلاقة تتغير: نوم أقل، وقت أقل معًا، وقرب أقل. عادةً هذا تكيّف مؤقت.",
+       "كثيرًا ما يُواجَه التوتر بـ«الهروب»: ساعات أطول في العمل، التدخين. هذا يساعد لوقت قصير لكنه يُبعد عن العائلة.",
+       "وهناك جوانب جميلة: الفخر، المعنى، القرب من الطفل. كثير من الآباء يريدون استعدادًا ودعمًا أكثر مما يحصلون عليه. أدلة متوسطة: مراجعة لـ22 دراسة نوعية (2018)."
+      ]
+     ],
+     [
+      "الجسم والهرمونات عند الآباء",
+      [
+       "عند الرجال الذين أصبحوا آباء ينخفض التستوستيرون في المتوسط، وبشكل أكبر لدى من يعتني بالطفل كثيرًا. هذا من دراسة كبيرة واحدة في الفلبين (2011).",
+       "في دراسة صغيرة (149 زوجًا، 2017) كان لدى الآباء ذوي التستوستيرون الأقل أعراض اكتئاب أكثر. هذه علاقة وليست سببًا مثبتًا.",
+       "في دراسة صغيرة أخرى (2000) كان البرولاكتين والكورتيزول أعلى لدى الآباء المنتظرين قبل الولادة.",
+       "الخلاصة: الهرمونات تتغير عند الآباء أيضًا، لكن هذا ليس تشخيصًا. لا تتناول هرمونات ولا تحاول «رفع» التستوستيرون بنفسك: في دراسة 2017 ارتبط ارتفاع تستوستيرون الأب بحالة أسوأ لدى الأم وبتوتر في العائلة."
+      ]
+     ],
+     [
+      "متلازمة الكوفاد (couvade syndrome، תסמונת קובאד)",
+      [
+       "تظهر لدى الأب المنتظر أثناء حمل الشريكة أعراض «حمل»: غثيان، حرقة، ألم في البطن أو الأسنان، صداع، زيادة في الوزن، تغيّر في الشهية والمزاج.",
+       "مدى انتشارها غير واضح: في دراسات مختلفة من نحو 1 من كل 5 إلى أكثر من نصف الآباء المنتظرين (الأردن، 2019: 59%). يُفسَّر هذا التفاوت باختلاف التعريفات والثقافات.",
+       "ليست تشخيصًا رسميًا: غير موجودة في DSM-5 ولا في ICD-11. التفسيرات (التوتر والقلق، التعاطف مع الشريكة، التغيرات الهرمونية) ما زالت فرضيات. أدلة ضعيفة: مراجعات ودراسات منفردة.",
+       "لا تنسب ألمًا جديدًا أو شكاوى مستمرة إلى الكوفاد: من الأفضل فحصها عند طبيب العائلة."
+      ]
+     ],
+     [
+      "استبيان EPDS",
+      [
+       "مقياس إدنبرة لاكتئاب ما بعد الولادة (Edinburgh Postnatal Depression Scale، EPDS، שאלון אדינבורו): 10 أسئلة عن شعورك خلال الأيام السبعة الأخيرة.",
+       "تم اختباره لدى الآباء (أستراليا، 2001؛ السويد، 2013). إنه يعمل، لكن درجات الرجال أقل في المتوسط، لذلك تختلف نقاط الفصل. لدى الآباء يلتقط الضيق والقلق العامّين أكثر من الاكتئاب وحده.",
+       "نتيجة الاستبيان ليست تشخيصًا. إذا أقلقتك إجاباتك، اعرضها على طبيب العائلة أو أخصائي نفسي."
+      ]
+     ],
+     [
+      "ما الذي يساعد",
+      [
+       "التحدث: مع الشريكة، مع صديق، مع آباء آخرين. قل بوضوح إن الأمر صعب عليك.",
+       "النوم بالتناوب، الحركة، وجبات منتظمة، كحول أقل. هذا هو الأساس وليس العلاج.",
+       "إذا استمرت العلامات أكثر من أسبوعين أو أثّرت على حياتك اليومية، توجّه إلى طبيب العائلة (רופא משפחה). يُعالَج الاكتئاب عند الرجال كما عند الجميع: علاج بالكلام مثل العلاج المعرفي السلوكي (CBT، טיפול קוגניטיבי-התנהגותי)، وعند الحاجة بالأدوية.",
+       "ما زالت البرامج المخصصة للآباء قليلة، وتأثيرها مدروس بشكل ضعيف (مراجعات منهجية من 2020 و2024). هذا لا يعني أن المساعدة لا تنفع: الاكتئاب يُعالَج، وهذا العلاج فعّال.",
+       "هذا مهم للطفل أيضًا: اكتئاب الأب في السنة الأولى مرتبط بصعوبات عاطفية وسلوكية لدى الطفل لاحقًا (دراسة من 2005، تحليل تلوي من 2025). العلاقة صغيرة. هذا ليس حكمًا نهائيًا، بل سبب لطلب المساعدة مبكرًا."
+      ]
+     ],
+     [
+      "أين تجد المساعدة في إسرائيل",
+      [
+       "طبيب العائلة (רופא משפחה): يقيّم حالتك ويمكنه تحويلك إلى أخصائي نفسي أو طبيب نفسي.",
+       "عيادة الصحة النفسية في صندوق المرضى (מרפאה לבריאות הנפש): الحجز عبر طبيب العائلة أو مركز اتصال الصندوق. اسأل الصندوق إن كنت تحتاج إلى تحويل أو טופס 17. عادةً مجانًا، وقد تكون هناك مشاركة في الدفع عند الطبيب النفسي.",
+       "خط عيران (ער״ן) للأمهات والآباء أثناء الحمل وبعد الولادة: ‎*9061، بشكل مجهول، بالعبرية.",
+       "عيران 1201: على مدار الساعة، مجانًا وبشكل مجهول؛ للعربية اضغط 7. خط للقادمين الجدد بالروسية والأمهرية والإنجليزية ولغات أخرى: ‎*3201، الأحد–الخميس من 16:00 إلى 21:00. واتساب: 052-845-1201، يوميًا من 8:00 إلى 24:00.",
+       "سهر (סה״ר): دعم مجهول عبر الدردشة في موقع sahar.org.il.",
+       "إذا كنتما تذهبان معًا إلى طيبات حلاف (טיפת חלב)، يمكنك أن تخبر الممرضة أيضًا بما تشعر به."
+      ]
+     ]
+    ],
+    "note": "ما مدى قوة الأدلة. قوية (تحليلات تلوية): مدى انتشار الاكتئاب عند الآباء وعلاقته باكتئاب الأم. متوسطة: كيف يظهر عند الرجال، ما الذي يزيد الخطر، العلاقة بنمو الطفل، استبيان EPDS لدى الآباء. ضعيفة: دور الهرمونات، متلازمة الكوفاد، برامج المساعدة المخصصة للآباء. هذا الموضوع للتعلّم ولا يغني عن استشارة طبيب أو أخصائي نفسي.",
+    "call": [
+     "أفكار عن الانتحار أو عن إيذاء نفسك أو الشريكة أو الطفل: اتصل بـ101 أو توجّه إلى أقرب قسم طوارئ. للتحدث فورًا: عيران 1201.",
+     "عدة ليالٍ تقريبًا بلا نوم مع طاقة كبيرة، أو أفكار ومعتقدات جديدة وغريبة: تحتاج إلى فحص عاجل في قسم الطوارئ.",
+     "مزاج منخفض أو عصبية أو قلق يستمر أكثر من أسبوعين أو يعيق العمل ورعاية العائلة: إلى طبيب العائلة في الأيام القريبة.",
+     "تشرب أكثر لتتأقلم: أخبر طبيبك بذلك."
+    ]
    }
   },
   "am": {
@@ -13506,6 +14222,106 @@ window.KoloTopics={
        "እንደ ምክንያቱ መድኃኒት፣ ቀዶ ሕክምና፣ IUI (የወንድ ዘርን በቀጥታ ወደ ማህፀን ማስገባት) ወይም IVF ሊቀርብ ይችላል።"
       ]
      ]
+    ]
+   },
+   "dadmood": {
+    "t": "አባት ከወሊድ በኋላ፦ ድባቴ እና ወደ አባትነት የሚደረግ ሽግግር",
+    "lead": "አባቶችም ድባቴ (depression) እና ጭንቀት ሊያጋጥማቸው ይችላል፦ በባለቤታቸው እርግዝና ወቅት እና ከወሊድ በኋላ ባለው የመጀመሪያ ዓመት። በወንዶች ላይ ብዙውን ጊዜ እንደ ሐዘን ሳይሆን እንደ ቁጡነት፣ ወደ ሥራ መሸሽ ወይም አልኮል መጠጣት ይታያል። ይህ ድክመት አይደለም፤ ሊታከምም ይችላል።",
+    "parts": [
+     [
+      "ምን ያህል የተለመደ ነው",
+      [
+       "ድባቴ ከ100 አባቶች ውስጥ በግምት 8–10 የሚሆኑትን ያጋጥማል፦ ከባለቤታቸው እርግዝና ጀምሮ ከወሊድ በኋላ እስከ አንድ ዓመት። ጠንካራ ማስረጃ፦ የ2010 (43 ጥናቶች) እና የ2016 (74 ጥናቶች) ሜታ-ትንተናዎች (meta-analysis)።",
+       "በመጀመሪያው ሜታ-ትንተና ብዙዎቹ ሁኔታዎች ከወሊድ በኋላ በ3–6 ወራት ውስጥ ነበሩ፤ በአዲሱ ግን ከጊዜው ጋር ግንኙነት አልተገኘም። ስለዚህ በመጀመሪያው ዓመት ሙሉ ራስዎን መከታተል ጠቃሚ ነው።",
+       "እናትየዋ ድባቴ ካለባት፣ አባትየውም ብዙ ጊዜ ድባቴ ይኖረዋል፦ የባልና ሚስት ሁኔታ የተያያዘ ነው። ጠንካራ ማስረጃ፦ ሜታ-ትንተናዎች።",
+       "ቃሉ፦ በአባቶች ላይ የሚከሰት የድህረ ወሊድ ድባቴ (paternal postnatal depression, דיכאון אחרי לידה אצל אבות)። ለአባቶች የተለየ ምርመራ (diagnosis) የለም፦ ሐኪሙ በዚህ ወቅት የጀመረውን ድባቴ ወይም ጭንቀት ይገመግማል።"
+      ]
+     ],
+     [
+      "በወንዶች ላይ እንዴት ሊታይ ይችላል",
+      [
+       "ቁጡነት፣ ድንገተኛ ንዴት፣ የማያቋርጥ ውጥረት።",
+       "ወደ ሥራ፣ ስልክ፣ ጨዋታዎች ወይም ስፖርት መሸሽ፣ ከቤተሰብ መራቅ።",
+       "አልኮል ወይም ማጨስ መጨመር፣ አደገኛ ድርጊቶች።",
+       "የአካል ቅሬታዎች፦ ራስ ምታት፣ የሆድ ህመም፣ ድካም።",
+       "እንዲሁም የተለመዱት ምልክቶች፦ የስሜት መቀዛቀዝ፣ በምንም አለመደሰት፣ ለመተኛት ጊዜ ቢኖርም እንቅልፍ ማጣት፣ የጥፋተኝነት ስሜት፣ «መጥፎ አባት ነኝ» የሚሉ ሐሳቦች፣ ከሕፃኑ ጋር ቅርበት ለመሰማት መቸገር።",
+       "ብዙ ወንዶች እነዚህን ስሜቶች ይደብቃሉ፤ አሁን እናትና ሕፃኑ ይበልጥ አስፈላጊ ናቸው ብለው ያስባሉ። መካከለኛ ማስረጃ፦ የጥራት ጥናቶች ግምገማዎች (2018፣ 2022) እና በአሜሪካ ስለ ወንዶች የድባቴ ምልክቶች የተደረገ ብሔራዊ ዳሰሳ (2013)።"
+      ]
+     ],
+     [
+      "አደጋውን የሚጨምሩ ነገሮች",
+      [
+       "በባለቤትዎ ላይ ድባቴ ወይም ጭንቀት።",
+       "የእንቅልፍ እጥረት፣ የገንዘብ ጫና፣ ዝግጁ ሳይሆኑ ወደ ሥራ መመለስ።",
+       "በትዳር ውስጥ ውጥረት፣ አነስተኛ ድጋፍ፣ «አልታይም» የሚል ስሜት።",
+       "አንዳንድ ጊዜ ግልጽ ምክንያት የለም። ያኔም እርዳታ መጠየቅ ይችላሉ።"
+      ]
+     ],
+     [
+      "ወደ አባትነት የሚደረግ ሽግግር፦ ብዙዎች የሚያልፉበት",
+      [
+       "አዲስ ሚና፦ «አሁን ማን ነኝ» — ባል፣ አባት፣ ሠራተኛ፤ ይህን ሁሉ እንዴት ማጣጣም እንደሚቻል።",
+       "በአንድ ጊዜ ብዙ ጥያቄዎች፦ ሥራ፣ ቤት፣ ሕፃን፣ ትዳር፤ ለራስ ጊዜ ማለት ይቻላል የለም።",
+       "ፍርሃቶች፦ እችላለሁ ወይ፣ ገንዘብ ይበቃል ወይ፣ ባለቤቴና ሕፃኑ ደህና ይሆናሉ ወይ። ከወሊድ በፊት ሕፃኑ «እውነተኛ አይመስልም» ሊሆን ይችላል።",
+       "ትዳሩ ይለወጣል፦ ያነሰ እንቅልፍ፣ አብሮ የሚያሳልፉት ያነሰ ጊዜና ቅርበት። ብዙውን ጊዜ ይህ ጊዜያዊ ማስተካከያ ነው።",
+       "ብዙ ጊዜ ውጥረት የሚቀረፈው «በመሸሽ» ነው፦ በሥራ ላይ ረዘም ያለ ሰዓት፣ ማጨስ። ይህ ለአጭር ጊዜ ይረዳል፤ ግን ከቤተሰብ ያርቃል።",
+       "መልካም ነገሮችም አሉ፦ ኩራት፣ ትርጉም፣ ከልጁ ጋር ቅርበት። ብዙ አባቶች ከሚያገኙት በላይ ዝግጅትና ድጋፍ ይፈልጋሉ። መካከለኛ ማስረጃ፦ የ22 የጥራት ጥናቶች ግምገማ (2018)።"
+      ]
+     ],
+     [
+      "በአባቶች ላይ አካልና ሆርሞኖች",
+      [
+       "አባት በሆኑ ወንዶች ላይ ቴስቶስትሮን በአማካይ ይቀንሳል፤ ልጁን ብዙ በሚንከባከቡት ላይ ይበልጥ ይቀንሳል። ይህ በፊሊፒንስ ከተደረገ አንድ ትልቅ ጥናት (2011) የተገኘ ነው።",
+       "በአንድ ትንሽ ጥናት (149 ጥንዶች፣ 2017) ዝቅተኛ ቴስቶስትሮን ያላቸው አባቶች ብዙ የድባቴ ምልክቶች ነበሯቸው። ይህ ግንኙነት ነው እንጂ የተረጋገጠ ምክንያት አይደለም።",
+       "በሌላ ትንሽ ጥናት (2000) ከወሊድ በፊት በሚጠብቁ አባቶች ላይ ፕሮላክቲንና ኮርቲሶል ከፍ ብለው ተገኝተዋል።",
+       "መደምደሚያ፦ ሆርሞኖች በአባቶችም ላይ ይለወጣሉ፤ ግን ይህ ምርመራ አይደለም። በራስዎ ሆርሞን አይውሰዱ፤ ቴስቶስትሮንንም «ለመጨመር» አይሞክሩ፦ በ2017 ጥናት ከፍተኛ የአባት ቴስቶስትሮን ከእናቲቱ የከፋ ደህንነትና ከቤተሰብ ውጥረት ጋር የተያያዘ ነበር።"
+      ]
+     ],
+     [
+      "የኩቫድ ሲንድሮም (couvade syndrome, תסמונת קובאד)",
+      [
+       "በባለቤቱ እርግዝና ወቅት በሚጠብቀው አባት ላይ «የእርግዝና» ምልክቶች ይታያሉ፦ ማቅለሽለሽ፣ ቃር፣ የሆድ ወይም የጥርስ ህመም፣ ራስ ምታት፣ ክብደት መጨመር፣ የምግብ ፍላጎትና የስሜት ለውጥ።",
+       "ምን ያህል የተለመደ እንደሆነ ግልጽ አይደለም፦ በተለያዩ ጥናቶች ከ5 አባቶች 1 ገደማ እስከ ከግማሽ በላይ (ዮርዳኖስ፣ 2019፦ 59%)። ልዩነቱ በተለያዩ ትርጓሜዎችና ባህሎች ይገለጻል።",
+       "ይፋዊ ምርመራ አይደለም፦ በDSM-5 እና በICD-11 ውስጥ የለም። ማብራሪያዎቹ (ውጥረትና ጭንቀት፣ ለባለቤት መራራት፣ የሆርሞን ለውጦች) እስካሁን መላምቶች ናቸው። ደካማ ማስረጃ፦ ግምገማዎችና ነጠላ ጥናቶች።",
+       "አዲስ ህመምን ወይም የማያቋርጡ ቅሬታዎችን በኩቫድ አያሳብቡ፦ በቤተሰብ ሐኪም ማስመርመር ይገባል።"
+      ]
+     ],
+     [
+      "የEPDS መጠይቅ",
+      [
+       "የኤዲንብራ የድህረ ወሊድ ድባቴ መለኪያ (Edinburgh Postnatal Depression Scale, EPDS, שאלון אדינבורו)፦ ባለፉት 7 ቀናት ስለተሰማዎት ስሜት 10 ጥያቄዎች።",
+       "በአባቶች ላይ ተፈትኗል (አውስትራሊያ፣ 2001፤ ስዊድን፣ 2013)። ይሠራል፤ ግን የወንዶች ነጥብ በአማካይ ዝቅ ያለ ስለሆነ የመለያ ነጥቦቹ ይለያሉ። በአባቶች ላይ ድባቴን ብቻ ሳይሆን አጠቃላይ ውጥረትንና ጭንቀትን ይይዛል።",
+       "የመጠይቁ ውጤት ምርመራ አይደለም። መልሶችዎ ካሳሰቡዎት ለቤተሰብ ሐኪምዎ ወይም ለሥነ ልቦና ባለሙያ ያሳዩ።"
+      ]
+     ],
+     [
+      "ምን ይረዳል",
+      [
+       "መነጋገር፦ ከባለቤትዎ፣ ከጓደኛ፣ ከሌሎች አባቶች ጋር። እንደከበደዎት በግልጽ ይናገሩ።",
+       "በተራ መተኛት፣ እንቅስቃሴ፣ መደበኛ ምግብ፣ ያነሰ አልኮል። ይህ መሠረት ነው እንጂ ሕክምና አይደለም።",
+       "ምልክቶቹ ከ2 ሳምንት በላይ ከቆዩ ወይም ኑሮዎን ካወኩ የቤተሰብ ሐኪምዎን (רופא משפחה) ያማክሩ። በወንዶች ላይ ድባቴ እንደማንኛውም ሰው ይታከማል፦ እንደ CBT (የአስተሳሰብና የባህሪ ሕክምና, טיפול קוגניטיבי-התנהגותי) ያለ የንግግር ሕክምና፣ አስፈላጊ ከሆነም መድኃኒት።",
+       "ለአባቶች ብቻ የተዘጋጁ ፕሮግራሞች እስካሁን ጥቂት ናቸው፤ ውጤታቸውም በደንብ አልተጠናም (የ2020 እና የ2024 ስልታዊ ግምገማዎች)። ይህ እርዳታ አይሠራም ማለት አይደለም፦ ድባቴ ይታከማል፤ ሕክምናውም ይሠራል።",
+       "ይህ ለሕፃኑም አስፈላጊ ነው፦ በመጀመሪያው ዓመት የአባት ድባቴ ከጊዜ በኋላ በልጁ ላይ ከሚታዩ የስሜትና የባህሪ ችግሮች ጋር የተያያዘ ነው (የ2005 ጥናት፣ የ2025 ሜታ-ትንተና)። ግንኙነቱ አነስተኛ ነው። ይህ ፍርድ አይደለም፤ ቶሎ እርዳታ ለማግኘት ምክንያት ነው።"
+      ]
+     ],
+     [
+      "በእስራኤል እርዳታ የት ይገኛል",
+      [
+       "የቤተሰብ ሐኪም (רופא משפחה)፦ ሁኔታዎን ይገመግማል፤ ወደ ሥነ ልቦና ባለሙያ ወይም የአእምሮ ሐኪም ሊልክዎ ይችላል።",
+       "የጤና ፈንድዎ (קופת חולים) የአእምሮ ጤና ክሊኒክ (מרפאה לבריאות הנפש)፦ በቤተሰብ ሐኪም ወይም በፈንዱ የጥሪ ማዕከል በኩል ይመዝገቡ። ሪፈራል ወይም טופס 17 ያስፈልግ እንደሆነ ፈንዱን ይጠይቁ። ብዙውን ጊዜ በነጻ ነው፤ በአእምሮ ሐኪም ዘንድ ተጨማሪ ክፍያ ሊኖር ይችላል።",
+       "የኤራን (ער״ן) መስመር ለእናቶችና ለአባቶች በእርግዝና ወቅትና ከወሊድ በኋላ፦ ‎*9061፣ ማንነትዎን ሳይገልጹ፣ በዕብራይስጥ።",
+       "ኤራን 1201፦ 24 ሰዓት፣ በነጻና ማንነትዎን ሳይገልጹ፤ ለዐረብኛ 7 ይጫኑ። በሩሲያኛ፣ በአማርኛ፣ በእንግሊዝኛና በሌሎች ቋንቋዎች ለአዲስ ገቢዎች (olim) መስመር፦ ‎*3201፣ ከእሑድ–ሐሙስ ከ16:00 እስከ 21:00። WhatsApp፦ 052-845-1201፣ በየቀኑ ከ8:00 እስከ 24:00።",
+       "ሳሃር (סה״ר)፦ በsahar.org.il ድረ ገጽ ላይ ማንነትዎን ሳይገልጹ በቻት የሚሰጥ ድጋፍ።",
+       "ከባለቤትዎ ጋር ወደ ቲፓት ሓላቭ (טיפת חלב) የሚሄዱ ከሆነ፣ ስለራስዎ ሁኔታ ለነርሷም መንገር ይችላሉ።"
+      ]
+     ]
+    ],
+    "note": "ምን ያህል ተረጋግጧል። ጠንካራ ማስረጃ (ሜታ-ትንተናዎች)፦ በአባቶች ላይ ድባቴ ምን ያህል የተለመደ እንደሆነና ከእናቲቱ ድባቴ ጋር ያለው ግንኙነት። መካከለኛ፦ በወንዶች ላይ እንዴት እንደሚታይ፣ አደጋውን የሚጨምሩ ነገሮች፣ ከልጁ እድገት ጋር ያለው ግንኙነት፣ በአባቶች ላይ የEPDS መጠይቅ። ደካማ፦ የሆርሞኖች ሚና፣ የኩቫድ ሲንድሮም፣ ለአባቶች ብቻ የተዘጋጁ የእርዳታ ፕሮግራሞች። ይህ ርዕስ ለትምህርት ነው፤ የሐኪም ወይም የሥነ ልቦና ባለሙያ ምክርን አይተካም።",
+    "call": [
+     "ራስን የማጥፋት ሐሳብ ወይም ራስዎን፣ ባለቤትዎን ወይም ሕፃኑን የመጉዳት ሐሳብ፦ ወደ 101 ይደውሉ ወይም በአቅራቢያ ወዳለ ድንገተኛ ክፍል ይሂዱ። ወዲያውኑ ለመነጋገር፦ ኤራን 1201።",
+     "ለብዙ ሌሊቶች ማለት ይቻላል ሳይተኙ ብዙ ጉልበት ካለዎት፣ ወይም አዲስና እንግዳ ሐሳቦችና እምነቶች ከተፈጠሩ፦ በድንገተኛ ክፍል አስቸኳይ ምርመራ ያስፈልጋል።",
+     "የስሜት መቀዛቀዝ፣ ቁጡነት ወይም ጭንቀት ከ2 ሳምንት በላይ ከቆየ ወይም ሥራንና ቤተሰብን መንከባከብን ካወከ፦ በቅርብ ቀናት የቤተሰብ ሐኪምዎን ያማክሩ።",
+     "ለመቋቋም ብለው ብዙ እየጠጡ ከሆነ፦ ለሐኪምዎ ይንገሩ።"
     ]
    }
   }
