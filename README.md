@@ -30,4 +30,4 @@
 
 ## mobile.html
 
-`mobile.html` — один самодостаточный файл для семейной копии. После изменения `index.html`, `style.css`, `languages.js`, `topics.js`, `guide.js`, `app.js` или `plan.md` пересоберите его: `python3 tools/build_mobile.py`.
+`mobile.html` — один самодостаточный файл для семейной копии. После изменения `index.html`, `style.css`, `languages.js`, `topics.js`, `anims.js`, `guide.js`, `app.js` или `plan.md` пересоберите его: `python3 tools/build_mobile.py`. Анимации для тем (`anims.js`) рисует `python3 tools/build_anims.py`: свои SVG без внешних картинок; правьте скрипт, а не `anims.js`.

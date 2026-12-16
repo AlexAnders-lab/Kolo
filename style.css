@@ -221,7 +221,8 @@ a.dr-sub.ready{color:var(--ink);font-weight:700;text-decoration:none;background:
 .g-pause{position:absolute;bottom:14px;inset-inline-end:14px;min-height:44px;border:0;cursor:pointer}
 .g-rock{transform-box:view-box;transform-origin:128px 172px;animation:rock 4s ease-in-out infinite}
 .g-roll{animation:roll 4s ease-in-out infinite}
-.g-anim.paused .g-rock,.g-anim.paused .g-roll{animation-play-state:paused}
+.g-anim.paused .g-rock,.g-anim.paused .g-roll,.g-anim.paused svg *{animation-play-state:paused}
+.g-anim+.g-steps{margin-bottom:14px}
 @keyframes rock{0%,100%{transform:rotate(-3.5deg)}50%{transform:rotate(3.5deg)}}
 @keyframes roll{0%,100%{transform:translateX(-3px)}50%{transform:translateX(3px)}}
 .g-steps{margin:0;padding-inline-start:22px;display:flex;flex-direction:column;gap:6px;font-size:16px}
